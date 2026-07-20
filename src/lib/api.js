@@ -1,0 +1,17 @@
+  export const defaultProducts = [
+    { id: 0, name: "Smartphone Samsung Galaxy A55 5G 8/256GB", image: "/pakaian-pria.png", price: 4599000, discount: "Hemat s.d 10% Pakai Bonus", rating: 4.8, sold: 234, shop: "SAMSUNG OFFICIAL", isOfficial: true, badge: "7.7" },
+    { id: 1, name: "Laptop ASUS VivoBook 14 Intel Core i5 16GB 512GB SSD", image: "/pakaian-pria.png", price: 8999000, discount: "Hemat s.d 15% Pakai Bonus", rating: 4.7, sold: 89, shop: "ASUS STORE ID", isOfficial: true, badge: "7.7" },
+    { id: 2, name: "iPhone 15 Pro Max 256GB Natural Titanium Original", image: "/pakaian-pria.png", price: 21499000, discount: "Hemat s.d 5% Pakai Bonus", rating: 4.9, sold: 512, shop: "iSTYLE INDONESIA", isOfficial: true, badge: "7.7" },
+    { id: 3, name: "Kemeja Pria Slim Fit Oxford Premium Anti Kusut", image: "/pakaian-pria.png", price: 189000, discount: "Hemat s.d 20% Pakai Bonus", rating: 4.6, sold: 1203, shop: "ERIGO OFFICIAL", isOfficial: true, badge: "7.7" },
+    { id: 4, name: "Sepatu Pria Running Nike Air Max 270 Original", image: "/pakaian-pria.png", price: 1499000, discount: "Hemat s.d 12% Pakai Bonus", rating: 4.8, sold: 347, shop: "NIKE INDONESIA", isOfficial: true, badge: "7.7" },
+    { id: 5, name: "Tas Ransel Pria Anti Air Laptop 15 inch Premium", image: "/pakaian-pria.png", price: 349000, discount: "Hemat s.d 8% Pakai Bonus", rating: 4.5, sold: 678, shop: "BODYPACK OFFICIAL", isOfficial: false, badge: "7.7" },
+    { id: 6, name: "Jam Tangan Pria Casio G-Shock Original GA-2100", image: "/pakaian-pria.png", price: 1250000, discount: "Hemat s.d 10% Pakai Bonus", rating: 4.9, sold: 445, shop: "CASIO CENTER", isOfficial: true, badge: "7.7" },
+    { id: 7, name: "Gelang Emas 24K Aksesoris Fashion Wanita Premium", image: "/pakaian-pria.png", price: 2100000, discount: "Hemat s.d 7% Pakai Bonus", rating: 4.7, sold: 92, shop: "GOLD FASHION", isOfficial: false, badge: "7.7" },
+    { id: 8, name: "Vitamin C 1000mg Suplemen Imun Tubuh 30 Tablet", image: "/pakaian-pria.png", price: 89000, discount: "Hemat s.d 18% Pakai Bonus", rating: 4.8, sold: 5621, shop: "KIMIA FARMA", isOfficial: true, badge: "7.7" },
+    { id: 9, name: "Gundam RG 1/144 Strike Freedom Full Burst Mode", image: "/pakaian-pria.png", price: 750000, discount: "Hemat s.d 6% Pakai Bonus", rating: 4.9, sold: 133, shop: "BANDAI OFFICIAL", isOfficial: true, badge: "7.7" },
+    { id: 10, name: "Rendang Daging Sapi Minang Asli Kemasan 250gr", image: "/pakaian-pria.png", price: 75000, discount: "Hemat s.d 5% Pakai Bonus", rating: 4.9, sold: 3201, shop: "RENDANG MAMA", isOfficial: false, badge: "7.7" },
+    { id: 11, name: "Skintific 5X Ceramide Barrier Repair Moisturizer 40g", image: "/pakaian-pria.png", price: 149000, discount: "Hemat s.d 25% Pakai Bonus", rating: 4.8, sold: 8923, shop: "SKINTIFIC OFFICIAL", isOfficial: true, badge: "7.7" },
+    { id: 12, name: "Kursi Gaming Ergonomis RGB Lumbar Support Adjustable", image: "/pakaian-pria.png", price: 1899000, discount: "Hemat s.d 10% Pakai Bonus", rating: 4.6, sold: 211, shop: "REXUS OFFICIAL", isOfficial: true, badge: "7.7" },
+    { id: 13, name: "Dress Wanita Korean Style Casual Floral Midi Dress", image: "/pakaian-pria.png", price: 159000, discount: "Hemat s.d 30% Pakai Bonus", rating:4.7, sold: 2341, shop: "FASHION KOREA ID", isOfficial: false, badge: "7.7" },
+  
+];
