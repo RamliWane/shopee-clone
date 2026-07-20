@@ -1,50 +1,114 @@
-import React from "react";
-import { defaultProducts } from "@/lib/api.js";
+import * as React from "react"
 
-export default function Card() {
-    return (
-        <div className="flex justify-center flex-wrap gap-2">
-            {defaultProducts.map((item) => (
+import { cn } from "@/lib/utils"
 
-            <a
-                key={item.id}
-                href="#"
-                className="block bg-white rounded-[10px] overflow-hidden w-[190px] cursor-pointer shadow-md hover:shadow-lg transition-shadow duration-300 ease-in-out"
-            >
-                <div className="bg-gray-50 h-[180px] flex items-center justify-center relative overflow-hidden">
-                    <img
-                        src={item.image}
-                        alt={item.name}
-                        className="h-full w-full object-contain p-2"
-                    />
-                </div>
+function Card({
+  className,
+  size = "default",
+  ...props
+}) {
+  return (
+    <div
+      data-slot="card"
+      data-size={size}
+      className={cn(
+        "group/card flex flex-col gap-(--card-spacing) overflow-hidden rounded-xl bg-card py-(--card-spacing) text-sm text-card-foreground ring-1 ring-foreground/10 [--card-spacing:--spacing(4)] has-data-[slot=card-footer]:pb-0 has-[>img:first-child]:pt-0 data-[size=sm]:[--card-spacing:--spacing(3)] data-[size=sm]:has-data-[slot=card-footer]:pb-0 *:[img:first-child]:rounded-t-xl *:[img:last-child]:rounded-b-xl",
+        className
+      )}
+      {...props} />
+  );
+}
 
-                <div className="p-[10px]">
-                    <p className="text-[13px] text-gray-800 leading-snug line-clamp-2 mb-[6px]">
-                        {item.name}
-                    </p>
-                    {item.discount && (
-                        <p className="text-[11px] text-red-500 font-medium mb-[6px]">
-                            {item.discount}
-                        </p>
-                    )}
-                    <div className="flex items-center gap-1 text-[11px] text-gray-500 mb-[6px]">
-                        <span className="text-yellow-400 text-xs">★</span>
-                        <span>{item.rating.toFixed(1)}</span>
-                        <span className="text-gray-300">•</span>
-                        <span>{item.sold} terjual</span>
-                    </div>
-                    <div className="flex items-center gap-1 text-[11px] text-gray-500">
-                        {item.isOfficial && (
-                            <span className="inline-flex items-center gap-[3px] bg-blue-50 text-blue-600 rounded px-[5px] py-[1px] text-[10px] font-medium">
-                                ✓ Official
-                            </span>
-                        )}
-                        <span className="truncate">{item.shop}</span>
-                    </div>
-                </div>
-            </a>
-            ))}
-        </div>
-    )
+function CardHeader({
+  className,
+  ...props
+}) {
+  return (
+    <div
+      data-slot="card-header"
+      className={cn(
+        "group/card-header @container/card-header grid auto-rows-min items-start gap-1 rounded-t-xl px-(--card-spacing) has-data-[slot=card-action]:grid-cols-[1fr_auto] has-data-[slot=card-description]:grid-rows-[auto_auto] [.border-b]:pb-(--card-spacing)",
+        className
+      )}
+      {...props} />
+  );
+}
+
+function CardTitle({
+  className,
+  ...props
+}) {
+  return (
+    <div
+      data-slot="card-title"
+      className={cn(
+        "font-heading text-base leading-snug font-medium group-data-[size=sm]/card:text-sm",
+        className
+      )}
+      {...props} />
+  );
+}
+
+function CardDescription({
+  className,
+  ...props
+}) {
+  return (
+    <div
+      data-slot="card-description"
+      className={cn("text-sm text-muted-foreground", className)}
+      {...props} />
+  );
+}
+
+function CardAction({
+  className,
+  ...props
+}) {
+  return (
+    <div
+      data-slot="card-action"
+      className={cn(
+        "col-start-2 row-span-2 row-start-1 self-start justify-self-end",
+        className
+      )}
+      {...props} />
+  );
+}
+
+function CardContent({
+  className,
+  ...props
+}) {
+  return (
+    <div
+      data-slot="card-content"
+      className={cn("px-(--card-spacing)", className)}
+      {...props} />
+  );
+}
+
+function CardFooter({
+  className,
+  ...props
+}) {
+  return (
+    <div
+      data-slot="card-footer"
+      className={cn(
+        "flex items-center rounded-b-xl border-t bg-muted/50 p-(--card-spacing)",
+        className
+      )}
+      {...props} />
+  );
+}
+
+export {
+  Card,
+  CardHeader,
+  CardFooter,
+  CardTitle,
+  CardAction,
+  CardDescription,
+  CardContent,
 }
